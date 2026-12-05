@@ -139,7 +139,8 @@
   ],
   "scripts": {
     "prepack": "node ./scripts/prepack.js",
-    "featureflags": "node ./scripts/featureflags/index.js"
+    "featureflags": "node ./scripts/featureflags/index.js",
+    "prepublishOnly": "node ./scripts/wanderlog-check-package.js"
   },
   "peerDependencies": {
     "@types/react": "^19.1.1",
